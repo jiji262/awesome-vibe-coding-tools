@@ -127,6 +127,7 @@
 ## 🔧 Specialized Tools
 
 - **[RepoPrompt](https://repoprompt.com/):** Mac-native AI file/code context builder, MCP server, and diff review workflow for structured codebase prompting.
+- **[Kite](https://kite.new/):** Agent-first design tool with a hosted MCP server, so Claude Code, Codex and Cursor draw editable frames, text and components in a shared design file and copy any frame out as HTML, React or Tailwind.
 - **[REA](https://github.com/morluto/rea):** Autonomous multi-agent reverse-engineering toolkit that analyzes undocumented codebases, runtime application behavior, and native binaries.
 - **[Craft Anything](https://github.com/storytold/craft-anything):** Rust-based framework for inspecting how existing software works and guiding coding agents to craft clean implementations.
 - **[DeepCode (Snyk)](https://snyk.io/product/deepcode-ai/):** AI fast code security analysis and actionable fix recommendations.
