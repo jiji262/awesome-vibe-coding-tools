@@ -144,6 +144,7 @@
 - **[BlackBox AI](https://blackbox.ai/):** Code completion plus security scan all-in-one.
 - **[ColDeco](https://coldeco.ai/):** Visual AI-generated code inspection and review.
 - **[IntelliDev](https://intellidev.ai/):** ML-powered terminal workflow assistant for devs/logs/tasks.
+- **[FileShare Pro](https://file-share-pro.com/developers):** MCP server, CLI and REST API that publish HTML pages built by coding agents to a shareable link, update them at the same URL, and return guest comments to the agent.
 
 
 <a id="agent-workbenches"></a>
