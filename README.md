@@ -6,7 +6,7 @@
 
 > A curated list of vibe coding plugins, IDEs, development tools, and workflow systems that enhance programming productivity through artificial intelligence.
 
-**Research refresh: 2026-11-18.** Recent reading covers October 25–November 18, 2026; catalog additions and lifecycle updates also reconcile renamed, archived, or sunset projects. Updated entries are checked against official documentation and repositories.
+**Research refresh: 2026-12-03.** Recent reading covers October 25–December 3, 2026; catalog additions and lifecycle updates also reconcile renamed, archived, or sunset projects. Updated entries are checked against official documentation and repositories.
 
 ## 📋 Table of Contents
 
@@ -34,16 +34,17 @@
 - **[Devin Desktop (formerly Windsurf)](https://devin.ai/desktop):** Cognition's rebranded AI IDE replacing Cascade with Devin Local, persistent background local sessions, a multi-tab Agent Command Center, MCP tool approval controls, and integrated Devin Review.
 - **[Kiro](https://kiro.dev/):** AWS spec-driven IDE with requirements/design/task workflows, classifier-assisted "Approve for me" permissions, compaction/permission hooks, opt-in OS command sandboxing, local IDE/CLI memory, Kiro Mobile for Android, and CloudTrail/OpenTelemetry governance.
 - **[Google Antigravity](https://antigravity.google/):** Google's agent-first development platform spanning the Antigravity desktop app, IDE, CLI, and SDK. Orchestrates `/swarm` subagent teams, Carbon/Argon + Hydrogen Orchestrator routing, Dynamic Workflows, cloud Remote Agents, Voice Mode, and an official Plugin Marketplace.
-- **[JetBrains Air](https://www.jetbrains.com/air/):** Unified agentic layer built into JetBrains 2026.3 IDEs that runs and reviews Junie (including free Junie Lite), Claude Agent, Codex, Gemini, GitHub Copilot, and OpenCode via ACP with line-anchored diff feedback and Air Governance.
+- **[JetBrains Air](https://www.jetbrains.com/air/):** General availability in JetBrains 2026.3 IDEs, now bundled as a standard agentic layer supporting Junie (including free Junie Lite), Claude Code, Codex, Gemini, GitHub Copilot, and OpenCode via ACP. Features line-anchored diff review, local model support, Java/Kotlin code intelligence, and Air Governance for multi-agent orchestration.
 - **[CodeBuddy (Tencent Cloud)](https://cloud.tencent.com/product/codebuddy):** AI-driven IDE for automated frontend/backend/database generation, integrated with multiple LLM choices and Figma-to-code capabilities.
 - **[Trae](https://trae.ai/):** ByteDance automated builder, syncs Figma design to code, and specializes in low-code prototyping for small teams.
 - **[Zed](https://zed.dev/):** Rust-powered 120fps editor with Agent Client Protocol (ACP) integration for external CLI agents (Claude, Codex, and others), `AGENTS.md` support, and cloud or self-hostable Zeta 2.1 edit predictions.
+- **[Apple Xcode](https://developer.apple.com/xcode/):** Apple's IDEs for macOS/iOS/Swift development now include built-in agentic coding support. Xcode 27 (WWDC 2026) enables natural-language-driven app development, while Xcode 26.3+ supports choosing your own AI agent chatbot for rapid iteration.
 - **[Lingma (Tongyi Lingma)](https://tongyi.aliyun.com/lingma):** Alibaba's flagship code assistant, supports Chinese/English, major IDEs and standalone operation.
 - **[Comate (Baidu)](https://comate.baidu.com/):** Multi-lingual, 50% real adoption, supports all major IDEs and plugins, end-to-end developer automation.
 - **[Qoder](https://qoder.ai/):** Intelligent code generation and programming assistant with support for multiple programming languages, offering code completion, error detection, and smart refactoring capabilities.
 - **[Crystal (Claude Code Manager)](https://github.com/stravu/crystal):** Historical Claude/Codex session and worktree manager; deprecated in February 2026 in favor of [Nimbalyst](https://github.com/nimbalyst/nimbalyst).
 - **[Void](https://voideditor.com/):** Open-source Cursor alternative, checkpoint visualization, agentic AI with any model/local hosting, privacy-focused for enterprise use.
-- **[IntelliJ IDEA AI](https://www.jetbrains.com/idea/):** Enterprise mainstream Java IDE with native AI completion, code navigation for massive projects.
+- **[IntelliJ IDEA AI](https://www.jetbrains.com/idea/):** Enterprise mainstream Java IDE with native AI completion, code navigation for massive projects. Now integrated with JetBrains Air for multi-agent orchestration in JetBrains 2026.3+.
 
 
 ## 💻 Terminal-Based AI Agents
@@ -103,7 +104,7 @@
 - **[CodeWP](https://codewp.ai/):** AI site builder for WordPress, end-to-end generation and deployment.
 - **[Figma Make](https://www.figma.com/):** Figma's AI-powered feature that creates functional prototypes and web apps from natural language prompts. Automatically generates frontend and backend code with Supabase integration for backend services.
 - **[Base44](https://base44.com/):** AI-powered no-code platform for building web and mobile apps through natural language conversations. Features built-in database, authentication, storage, analytics, and email functionality with seamless external service integration.
-- **[Conductor](https://conductor.build/):** AI-powered development platform with automated code generation, error fixing, and batch refactoring capabilities. Integrates with GitHub, GitLab, AWS CodeCommit, Azure DevOps, and BitBucket for streamlined workflows.
+- **[Conductor](https://conductor.build/):** AI-powered development platform with automated code generation, error fixing, and batch refactoring capabilities. Integrates with GitHub, GitLab, AWS CodeCommit, Azure DevOps, and BitBucket for streamlined workflows. **Status update (December 2026):** Joining Meta; Conductor Cloud shutdown announced.
 - **[Aura](https://www.aura.build/):** AI-enhanced development platform offering real-time collaboration, intelligent code analysis, and automated optimization for building high-performance applications.
 - **[Verdent](https://www.verdent.ai/):** Cloud-based AI development platform focused on sustainable and efficient application development with AI-driven code reviews and performance optimization.
 
@@ -276,7 +277,8 @@ Official sources, ordered by publication date. Older tools added to the catalog 
 
 | Published | Article | Practical takeaway |
 | --- | --- | --- |
-| 2026-11-11 | [Air in JetBrains IDEs: Run and Review AI Coding Agents](https://blog.jetbrains.com/ai/2026/11/air-in-jetbrains-ides-ga/) | JetBrains 2026.3 ships Air natively to run Junie, Claude, Codex, Gemini, Copilot, and OpenCode via ACP with line-anchored diff review. |
+| 2026-12-03 | 2026 AI Coding Agent Market Analysis | Stack Overflow 2026 survey: Claude Code leads at 65.5% adoption, followed by GitHub Copilot (58.7%), Codex (29.5%), Cursor (25.5%), and Antigravity (16.0%). Overall AI usage among engineers reached 88.3% (vs. 72% in 2024). |
+| 2026-11-11 | [Air in JetBrains IDEs: Run and Review AI Coding Agents](https://blog.jetbrains.com/ai/2026/11/air-in-jetbrains-ides-ga/) | JetBrains 2026.3 ships Air natively to run Junie, Claude, Codex, Gemini, Copilot, and OpenCode via ACP with line-anchored diff review and local model support. |
 | 2026-11-06 | [Voice Chat with Agents](https://cursor.com/changelog/voice-chat) | Real-time two-way voice calls let developers query diffs, inspect runs, and steer coding agents across Cursor IDE, web, and iOS. |
 | 2026-11-06 | [Beyond code generation: A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/) | Practical workflow patterns for scoping specs, orchestrating parallel agents, verifying diffs, and debugging production incidents. |
 | 2026-11-05 | [Build Live Apps in Cursor](https://cursor.com/changelog/build-live-apps) | Cloud agents scaffold, security-check, provision Postgres/SSO, and publish shareable live web apps directly from Cursor. |

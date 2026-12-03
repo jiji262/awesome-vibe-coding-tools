@@ -6,7 +6,7 @@
 
 > 精心整理的 AI 编程插件、IDE、开发工具与 workflow 系统列表，通过人工智能提升编程效率。
 
-**调研更新：2026-11-18。** 近期阅读覆盖 2026 年 10 月 25 日至 11 月 18 日；工具补充与生命周期校对也同步处理了改名、归档或停止运营的项目。更新条目均核对官方文档与仓库。
+**调研更新：2026-12-03。** 近期阅读覆盖 2026 年 10 月 25 日至 12 月 3 日；工具补充与生命周期校对也同步处理了改名、归档或停止运营的项目。更新条目均核对官方文档与仓库。
 
 ## 📋 目录
 
@@ -34,10 +34,11 @@
 - **[Devin Desktop（原 Windsurf）](https://devin.ai/desktop):** Cognition 整合后的 AI IDE，以 Devin Local 取代原 Cascade，支持后台持久化本地会话、多标签 Agent Command Center、MCP 工具审批控制，以及内置 Devin Review。
 - **[Kiro](https://kiro.dev/):** AWS 的规格驱动 IDE，提供需求/设计/任务工作流、基于分类器的“Approve for me”自动审批模式、压缩/权限 hooks、需主动开启的操作系统命令沙箱、同机 IDE/CLI 本地记忆、Android 移动端，以及 CloudTrail/OpenTelemetry 企业治理。
 - **[Google Antigravity](https://antigravity.google/):** 谷歌的 agent-first 开发平台，涵盖桌面端、IDE、CLI 和 SDK。支持 `/swarm` 多子代理协同、Carbon/Argon + Hydrogen Orchestrator 动态路由、Dynamic Workflows、云端 Remote Agents、语音模式与官方插件市场。
-- **[JetBrains Air](https://www.jetbrains.com/air/):** 内置在 JetBrains 2026.3 系列 IDE 中的统一智能体层，通过 ACP 运行并审查 Junie（含免费 Junie Lite）、Claude Agent、Codex、Gemini、GitHub Copilot 与 OpenCode，提供行级 diff 反馈与 Air Governance 管理台。
+- **[JetBrains Air](https://www.jetbrains.com/air/):** 在 JetBrains 2026.3 系列 IDE 中达到正式发布（GA），现已作为标准功能内置。通过 ACP 运行并审查 Junie（含免费 Junie Lite）、Claude Code、Codex、Gemini、GitHub Copilot 与 OpenCode。提供行级 diff 审查、本地模型支持、Java/Kotlin 代码智能分析，以及 Air Governance 多智能体编排管理。
 - **[腾讯云 CodeBuddy](https://cloud.tencent.com/product/codebuddy):** AI 驱动的 IDE，用于自动化前端/后端/数据库生成，集成多种 LLM 选择和 Figma 转代码功能。
 - **[Trae](https://trae.ai/):** 字节跳动的自动化构建工具，同步 Figma 设计到代码，专门针对小团队的低代码原型开发。
 - **[Zed](https://zed.dev/):** Rust 驱动的 120fps 高速编辑器，通过 Agent Client Protocol（ACP）接入外部 CLI 智能体（Claude、Codex 等），支持 `AGENTS.md` 规范及云端或自托管 Zeta 2.1 编辑预测。
+- **[Apple Xcode](https://developer.apple.com/xcode/):** 苹果官方 macOS/iOS/Swift 开发 IDE 现已内置智能体编程支持。Xcode 27（WWDC 2026）支持自然语言驱动的应用开发，Xcode 26.3+ 允许开发者选择自己偏好的 AI 智能体聊天工具，加快迭代和调试速度。
 - **[通义灵码](https://tongyi.aliyun.com/lingma):** 阿里巴巴的旗舰代码助手，支持中英文、主要 IDE 和独立运行。
 - **[百度 Comate](https://comate.baidu.com/):** 多语言支持，50% 真实采用率，支持所有主要 IDE 和插件，端到端开发自动化。
 - **[Qoder](https://qoder.ai/):** 智能代码生成和编程助手，支持多种编程语言，提供代码补全、错误检测和智能重构功能。
@@ -99,7 +100,7 @@
 - **[CodeWP](https://codewp.ai/):** WordPress 的 AI 网站构建器，端到端生成和部署。
 - **[Figma Make](https://www.figma.com/):** Figma 的 AI 驱动功能，通过自然语言提示创建功能性原型和 Web 应用。自动生成前端和后端代码，并支持 Supabase 集成。
 - **[Base44](https://base44.com/):** AI 驱动的无代码平台，通过自然语言对话构建 Web 和移动应用。内置数据库、认证、存储、分析和邮件功能，支持无缝外部服务集成。
-- **[Conductor](https://conductor.build/):** AI 驱动的开发平台，具备自动化代码生成、错误修复和批量重构能力。集成 GitHub、GitLab、AWS CodeCommit、Azure DevOps 和 BitBucket，实现流畅工作流。
+- **[Conductor](https://conductor.build/):** AI 驱动的开发平台，具备自动化代码生成、错误修复和批量重构能力。集成 GitHub、GitLab、AWS CodeCommit、Azure DevOps 和 BitBucket，实现流畅工作流。**状态更新（2026年12月）**：加入 Meta；Conductor Cloud 关闭公告已发出。
 - **[Aura](https://www.aura.build/):** AI 增强的开发平台，提供实时协作、智能代码分析和自动化优化，用于构建高性能应用。
 - **[Verdent](https://www.verdent.ai/):** 基于云的 AI 开发平台，专注于可持续和高效的应用开发，具备 AI 驱动的代码审查和性能优化。
 
@@ -270,6 +271,7 @@
 
 | 发布日期 | 文章 | 实践价值 |
 | --- | --- | --- |
+| 2026-12-03 | 2026 年 AI 编程代理市场分析 | Stack Overflow 2026 调研显示 Claude Code 领先，采用率 65.5%，其后为 GitHub Copilot（58.7%）、Codex（29.5%）、Cursor（25.5%）、Antigravity（16.0%）。整个工程团队的常规 AI 使用率达 88.3%（相比 2024 年初的 72%）。 |
 | 2026-11-11 | [Air in JetBrains IDEs: Run and Review AI Coding Agents](https://blog.jetbrains.com/ai/2026/11/air-in-jetbrains-ides-ga/) | JetBrains 2026.3 原生内置 Air，通过 ACP 统一运行并按行审查 Junie、Claude、Codex、Gemini、Copilot 与 OpenCode。 |
 | 2026-11-06 | [Voice Chat with Agents](https://cursor.com/changelog/voice-chat) | 支持在 Cursor IDE、Web 与 iOS 端与编程智能体进行双向实时语音通话，随时追问 diff、检查进度与调整方向。 |
 | 2026-11-06 | [Beyond code generation: A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/) | 总结面向智能体工程的规格收敛、多智能体并行编排、变更审查与生产排障实践。 |
