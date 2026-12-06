@@ -107,6 +107,7 @@
 - **[Conductor](https://conductor.build/):** 本地与云端多智能体工作台（现为 **Conductor from Meta**；加入 Meta 后曾一度宣布关闭 Conductor Cloud，随后团队[更新公告](https://www.conductor.build/announcement)确认将继续开发 Conductor）。在隔离 Git worktree 或云端 microVM 沙箱中并行运行 Claude Code、Codex、Cursor、OpenCode 及 Meta 的 Muse Code，并支持多人实时协作工作区。
 - **[Aura](https://www.aura.build/):** AI 增强的开发平台，提供实时协作、智能代码分析和自动化优化，用于构建高性能应用。
 - **[Verdent](https://www.verdent.ai/):** 基于云的 AI 开发平台，专注于可持续和高效的应用开发，具备 AI 驱动的代码审查和性能优化。
+- **[云起远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_jiji262):** 浏览器打开即用的远程开发云桌面，预装 VS Code、Claude Code、Codex、Gemini CLI、Cursor，任何设备都能接着 Vibe Coding，无需配置本地环境。商业服务，可免费试用 6 小时；AI 工具账号需自备（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）。
 
 ## 🏢 企业级解决方案
 
