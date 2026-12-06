@@ -111,6 +111,7 @@
 - **[Conductor](https://conductor.build/):** Multi-agent local and cloud workspace (now **Conductor from Meta**; after joining Meta and initially announcing a Conductor Cloud shutdown, the team [updated its announcement](https://www.conductor.build/announcement) confirming continued development). Runs parallel coding agents (Claude Code, Codex, Cursor, OpenCode, and Meta's Muse Code) in isolated Git worktrees or cloud microVM sandboxes with multiplayer workspaces.
 - **[Aura](https://www.aura.build/):** AI-enhanced development platform offering real-time collaboration, intelligent code analysis, and automated optimization for building high-performance applications.
 - **[Verdent](https://www.verdent.ai/):** Cloud-based AI development platform focused on sustainable and efficient application development with AI-driven code reviews and performance optimization.
+- **[Yunqi Remote Dev Desktop (云起远程开发电脑)](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_jiji262):** Browser-based remote development desktop with VS Code, Claude Code, Codex, Gemini CLI and Cursor preinstalled, so you can vibe-code from any device without setting up a local environment. Commercial service with a 6-hour free trial; bring your own AI tool accounts (Claude account required separately, only in countries/regions supported by Anthropic; Claude 账号需自备，限 Anthropic 支持的国家/地区使用).
 
 
 ## 🏢 Enterprise & Platform Solutions
