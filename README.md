@@ -221,6 +221,8 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[kellemar/claude-code-specs-generator](https://github.com/kellemar/claude-code-specs-generator):** A documentation and context management system inspired by Amazon's Kiro IDE that generates structured specification documents for Claude Code.
 
 <a id="multi-agent-orchestration"></a>
+
+- **[bmtrnavsky/disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding):** Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
 ## 🤖 Multi-Agent Orchestration & Collaboration
 
 - **[affaan-m/ECC](https://github.com/affaan-m/ECC):** The agent harness performance optimization system (formerly `everything-claude-code`). Skills, instincts, memory, security, and research-first development for Claude Code, Codex, OpenCode, Cursor, and beyond.
