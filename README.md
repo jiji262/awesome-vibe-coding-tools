@@ -236,6 +236,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[avivl/claude-007-agents](https://github.com/avivl/claude-007-agents):** A unified AI agent orchestration system featuring dozens of specialized agents across 14 categories for modern software development.
 - **[N1nEmAn/acca](https://github.com/N1nEmAn/acca):** A multi-AI collaborative workflow system that lets Antigravity orchestrate Claude CLI and Codex CLI together.
 - **[williamnie/aegisFlow](https://github.com/williamnie/aegisFlow):** A multi-agent workflow that turns an idea into a full PRD and technical design, then orchestrates local toolchains to build it.
+- **[Orkas](https://orkas.ai/?source=gh_jiji_vibecoding&utm_source=github.com&utm_medium=referral&utm_campaign=github&utm_content=awesome_list):** MIT-licensed desktop workspace that coordinates Claude Code and Codex on scoped development tasks through one Commander.
 
 <a id="task-memory-workspace"></a>
 ## 🗂️ Task, Memory & Workspace Management
