@@ -219,6 +219,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[papaoloba/spec-based-claude-code](https://github.com/papaoloba/spec-based-claude-code):** Implementation of a Spec-Driven Development workflow in Claude Code using custom slash commands.
 - **[pdoronila/cc-sdd](https://github.com/pdoronila/cc-sdd):** Spec Driven Development Workflow inside Claude Code.
 - **[kellemar/claude-code-specs-generator](https://github.com/kellemar/claude-code-specs-generator):** A documentation and context management system inspired by Amazon's Kiro IDE that generates structured specification documents for Claude Code.
+- **[asad-haider/spec-driven-template](https://github.com/asad-haider/spec-driven-template):** GitHub template that interviews you, records the stack as an ADR, generates per-stack rules, then has Claude Code, Codex or OpenCode build one spec'd, verified slice at a time.
 
 <a id="multi-agent-orchestration"></a>
 ## 🤖 Multi-Agent Orchestration & Collaboration
