@@ -269,6 +269,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[OneRedOak/claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows):** Battle-tested workflows and configurations distilled from heavy Claude Code usage in an AI-native startup context.
 - **[feiskyer/claude-code-settings](https://github.com/feiskyer/claude-code-settings):** Claude Code settings, commands, and agents for vibe coding.
 - **[quboqin/template-agenticide-vibecoding](https://github.com/quboqin/template-agenticide-vibecoding):** A customized Claude Code R&D workflow system and AI team collaboration framework based on spec-driven and test-driven development.
+- **[IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp):** MIT-licensed Claude Code plugin, `imba-agent` skill, OpenAPI 3.0.3 spec, and dual Streamable HTTP MCP servers (keyless Docs + Ed25519 prepaid Spend) enabling agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards with zero crypto-withdrawal endpoints.
 
 <a id="visual-workflow-tooling"></a>
 ## 🛠️ Visual Workflow Tooling
