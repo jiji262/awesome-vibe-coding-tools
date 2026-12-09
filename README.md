@@ -227,6 +227,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents):** A complete AI agency at your fingertips, from frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers, with specialized experts, processes, and deliverables.
 - **[wshobson/agents](https://github.com/wshobson/agents):** Intelligent automation and multi-agent orchestration for Claude Code.
 - **[paperclipai/paperclip](https://github.com/paperclipai/paperclip):** Self-hosted agent-team control plane with roles, tasks, budgets, approvals, scheduling, and local Claude/Codex adapters; agent chat remains experimental.
+- **[ProPR](https://propr.dev/):** Self-hosted GitHub orchestration that runs coding agents in parallel with separate Docker containers and Git worktrees, turning labeled issues into reviewable pull requests.
 - **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode):** Multi-agent orchestration for Claude Code with Autopilot, Ultrapilot, Swarm, Pipeline, and Ecomode modes, plus many built-in skills and specialized agents.
 - **[fengshao1227/ccg-workflow](https://github.com/fengshao1227/ccg-workflow):** A multi-model collaborative development system with Claude orchestration, Codex backend support, Gemini frontend support, and a full-stack command set.
 - **[stellarlinkco/myclaude](https://github.com/stellarlinkco/myclaude):** Multi-agent orchestration workflow for Claude Code, Codex, Gemini, and OpenCode.
