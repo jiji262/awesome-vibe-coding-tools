@@ -246,6 +246,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[gastownhall/beads](https://github.com/gastownhall/beads):** A Git-backed memory and issue graph upgrade for coding agents (moved from `steveyegge/beads`).
 - **[gastownhall/gastown](https://github.com/gastownhall/gastown):** Gas Town, a multi-agent workspace manager (moved from `steveyegge/gastown`).
 - **[snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks):** A simple task management system for managing AI dev agents.
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom):** ClickHouse Loom, memory for coding agents linked to your code: a self-hosted code index and shared memory for Claude Code, Codex, Cursor and Gemini CLI, with lessons flagged when the code they describe changes.
 
 <a id="skills-context-packs"></a>
 ## 🧩 Skills, Context Engineering & Agent Packs
