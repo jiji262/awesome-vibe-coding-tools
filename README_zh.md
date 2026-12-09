@@ -221,6 +221,7 @@
 - **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)：** 把完整 AI agency 带到你手边：从前端专家到社区运营、从创意注入到现实校验，每个智能体都有明确人格、流程与交付物。
 - **[wshobson/agents](https://github.com/wshobson/agents)：** 面向 Claude Code 的智能自动化与多智能体编排。
 - **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)：** 可自托管的 Agent 团队控制台，提供角色、任务、预算、审批、定时和本机 Claude/Codex adapters；Agent 聊天仍为实验性。
+- **[ProPR](https://propr.dev/)：** 可自托管的 GitHub 编程智能体编排工具，通过独立的 Docker 容器和 Git 工作树并行执行任务，将带标签的议题转成可审查的拉取请求。
 - **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)：** 面向 Claude Code 的多智能体编排系统，支持 Autopilot、Ultrapilot、Swarm、Pipeline、Ecomode 五种执行模式，并内置大量 skills 与专用 agents。
 - **[fengshao1227/ccg-workflow](https://github.com/fengshao1227/ccg-workflow)：** 多模型协作开发系统：Claude 负责编排，Codex 负责后端，Gemini 负责前端，提供一键安装与覆盖全流程的命令集。
 - **[stellarlinkco/myclaude](https://github.com/stellarlinkco/myclaude)：** 多智能体编排工作流系统，支持 Claude Code、Codex、Gemini 与 OpenCode。
