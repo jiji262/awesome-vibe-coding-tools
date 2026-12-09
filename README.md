@@ -188,6 +188,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[cc-connect](https://github.com/chenhg5/cc-connect):** Connects installed coding CLIs to WeChat, Feishu, Telegram, Slack, and other messengers; session/API-provider commands do not establish cross-CLI context migration.
 - **[VibeTunnel](https://github.com/amantus-ai/vibetunnel):** Browser and phone control of existing terminal sessions, including coding CLIs; a terminal bridge rather than a structured cross-agent chat workspace.
 - **[CC Switch](https://github.com/farion1231/cc-switch):** Desktop CLI/provider configuration, installation, MCP, skills, usage, and session tools; a companion configuration manager rather than a unified conversation runtime.
+- **[AGENTCode IDE](https://agentcode.win):** Free, open-source (MIT) desktop IDE for Windows and Linux that runs coding agents on local models through Ollama or LM Studio, or on ChatGPT, Claude, Gemini, DeepSeek and Mistral, each in its own git worktree; builds, tests and lints their changes before you approve them, with a task and pull-request board.
 
 <a id="cli-workflow-systems"></a>
 ## 🧰 CLI Workflow Systems & Agent Enhancers
