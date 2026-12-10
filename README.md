@@ -111,6 +111,7 @@
 - **[Conductor](https://conductor.build/):** Multi-agent local and cloud workspace (now **Conductor from Meta**; after joining Meta and initially announcing a Conductor Cloud shutdown, the team [updated its announcement](https://www.conductor.build/announcement) confirming continued development). Runs parallel coding agents (Claude Code, Codex, Cursor, OpenCode, and Meta's Muse Code) in isolated Git worktrees or cloud microVM sandboxes with multiplayer workspaces.
 - **[Aura](https://www.aura.build/):** AI-enhanced development platform offering real-time collaboration, intelligent code analysis, and automated optimization for building high-performance applications.
 - **[Verdent](https://www.verdent.ai/):** Cloud-based AI development platform focused on sustainable and efficient application development with AI-driven code reviews and performance optimization.
+- **[PeerMake](https://peermake.app/):** Builds web apps from a plain description or a coding agent connected over MCP, checks each change in a real browser, and gives every app its own SQL database. The Free plan needs no card and allows private preview with full .zip and .sql export; publishing starts on Starter at $20 a month.
 
 
 ## 🏢 Enterprise & Platform Solutions
