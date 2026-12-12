@@ -105,6 +105,7 @@
 - **[Figma Make](https://www.figma.com/):** Figma 的 AI 驱动功能，通过自然语言提示创建功能性原型和 Web 应用。自动生成前端和后端代码，并支持 Supabase 集成。
 - **[Base44](https://base44.com/):** 被 Wix 收购的 AI 无代码平台，支持自然语言对话、Figma 画板导入与 URL 转应用，内置数据库、认证、存储、分析和邮件功能。
 - **[Conductor](https://conductor.build/):** 本地与云端多智能体工作台（现为 **Conductor from Meta**；加入 Meta 后曾一度宣布关闭 Conductor Cloud，随后团队[更新公告](https://www.conductor.build/announcement)确认将继续开发 Conductor）。在隔离 Git worktree 或云端 microVM 沙箱中并行运行 Claude Code、Codex、Cursor、OpenCode 及 Meta 的 Muse Code，并支持多人实时协作工作区。
+- **[Meldom](https://meldom.com/):** 桌面应用（Mac、Windows），用你自己的订阅让 Claude Code、Codex、OpenCode 和 ACP 智能体作为一个团队并行工作。每个对话在独立的工作区中运行，对话可中途切换智能体，并可通过手机应用在离开电脑时回复智能体、审查改动。付费，闭源。
 - **[Aura](https://www.aura.build/):** AI 增强的开发平台，提供实时协作、智能代码分析和自动化优化，用于构建高性能应用。
 - **[Verdent](https://www.verdent.ai/):** 基于云的 AI 开发平台，专注于可持续和高效的应用开发，具备 AI 驱动的代码审查和性能优化。
 
