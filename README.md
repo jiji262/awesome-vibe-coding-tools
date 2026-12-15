@@ -236,6 +236,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[avivl/claude-007-agents](https://github.com/avivl/claude-007-agents):** A unified AI agent orchestration system featuring dozens of specialized agents across 14 categories for modern software development.
 - **[N1nEmAn/acca](https://github.com/N1nEmAn/acca):** A multi-AI collaborative workflow system that lets Antigravity orchestrate Claude CLI and Codex CLI together.
 - **[williamnie/aegisFlow](https://github.com/williamnie/aegisFlow):** A multi-agent workflow that turns an idea into a full PRD and technical design, then orchestrates local toolchains to build it.
+- **[agentrail-co/software-factory](https://github.com/agentrail-co/software-factory):** Coordinates Claude Code, Codex, and Gemini CLI across triage, planning, and implementation, then runs offline checks before a reviewer approves the commit.
 
 <a id="task-memory-workspace"></a>
 ## 🗂️ Task, Memory & Workspace Management
