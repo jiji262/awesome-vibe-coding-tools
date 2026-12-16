@@ -151,6 +151,7 @@
 - **[Greptile](https://www.greptile.com/):** AI code-review agent that indexes repository files, functions, and dependencies to assess pull requests beyond the changed lines and apply custom team context.
 - **[Open Code Review](https://github.com/alibaba/open-code-review):** Alibaba's open-source hybrid deterministic + LLM pull-request review engine built to audit high-volume agent-generated code at scale.
 - **[SkillSpector](https://github.com/NVIDIA/SkillSpector):** NVIDIA's security scanner for AI agent skills, detecting prompt injection, secret exfiltration, vulnerabilities, and unsafe tool patterns.
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle):** Open-source local production-hygiene gate for AI coding agents and CI (secrets/forbidden patterns, risky-command guard, lint/typecheck/test gates, quick a11y, MCP server).
 - **[Blitz](https://blitzjs.com/):** Native Next.js AI plugin for rapid frontend dev.
 - **[BlackBox AI](https://blackbox.ai/):** Code completion plus security scan all-in-one.
 - **[ColDeco](https://coldeco.ai/):** Visual AI-generated code inspection and review.
