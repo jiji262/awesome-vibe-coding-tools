@@ -277,6 +277,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[meta/astryx](https://github.com/meta/astryx):** Meta's customizable, agent-ready open-source React design system with a built-in MCP server and localized AI design-token rules.
 - **[breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio):** A visual workflow editor for AI agents with natural-language editing, export, and run support.
 - **[Stitch](https://stitch.withgoogle.com/):** Google Labs' AI-native UI design canvas that turns natural language into high-fidelity interfaces. Supports rapid iteration, critique, and export toward downstream developer tools.
+- **[Silt](https://silt.app/):** Design on your live React app. Claude Code, Codex or Cursor edit your running Next.js or Vite code on a canvas, and each change opens as a GitHub pull request with before and after screenshots.
 - **[OleynikAleksandr/antigravity-subagents](https://github.com/OleynikAleksandr/antigravity-subagents):** Infrastructure that enables Antigravity IDE to utilize specialized sub-agents.
 
 <a id="historical-workflow-references"></a>
