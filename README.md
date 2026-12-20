@@ -246,6 +246,7 @@ Local CLI workspaces, task consoles, and phone bridges. See the [63-project comp
 - **[gastownhall/beads](https://github.com/gastownhall/beads):** A Git-backed memory and issue graph upgrade for coding agents (moved from `steveyegge/beads`).
 - **[gastownhall/gastown](https://github.com/gastownhall/gastown):** Gas Town, a multi-agent workspace manager (moved from `steveyegge/gastown`).
 - **[snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks):** A simple task management system for managing AI dev agents.
+- **[move37-com/remynd-mcp](https://github.com/move37-com/remynd-mcp):** MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd.
 
 <a id="skills-context-packs"></a>
 ## 🧩 Skills, Context Engineering & Agent Packs

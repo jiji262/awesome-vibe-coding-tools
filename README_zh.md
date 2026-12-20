@@ -240,6 +240,7 @@
 - **[gastownhall/beads](https://github.com/gastownhall/beads)：** 基于 Git 的编码代理记忆与任务图谱增强工具（由 `steveyegge/beads` 迁移）。
 - **[gastownhall/gastown](https://github.com/gastownhall/gastown)：** Gas Town：多智能体工作区管理器（由 `steveyegge/gastown` 迁移）。
 - **[snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks)：** 一个用于管理 AI 开发智能体的简洁任务管理系统。
+- **[move37-com/remynd-mcp](https://github.com/move37-com/remynd-mcp)：** MIT 许可的 MCP 服务器，将 Claude Code、Codex 及各类 MCP 智能体连接到 ReMynd 在本地记录的屏幕历史。
 
 <a id="skills-context-packs"></a>
 ## 🧩 Skills、上下文工程与 Agent 套件
