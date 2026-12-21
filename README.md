@@ -102,6 +102,7 @@
 - **[v0 (Vercel)](https://v0.app/):** Natural language to React/shadcn UI and full-stack web apps powered by Vercel Sandbox VM previews, automatic Git branch/PR workflows, v0 Skills, built-in codebase `Security Check` auditing, Slack MCP integration, and ChatGPT Business sign-in.
 - **[Bolt.new (StackBlitz)](https://bolt.new/):** Full-stack app creation/deployment in-browser leveraging WebContainers, visual version history, Expo mobile export, and team token governance with no local tooling required.
 - **[Lovable](https://lovable.dev/):** Natural-language full-stack app builder defaulting to TanStack Start, with Lovable Cloud MCP, permission/RLS security checks, and enterprise BYOC deployment on AWS and Azure.
+- **[Seele AI](https://www.seeles.ai/):** Browser-based game builder that generates code and assets from natural language and lets developers playtest changes to game mechanics.
 - **[Replit AI Agent/Ghostwriter](https://replit.com/ai):** Browser IDE and Cloud Agents with multi-lingual coding, performance/monitoring subagents, and reviewable pull requests against team repositories.
 - **[Google AI Studio](https://aistudio.google.com/):** Google's prompt-to-production app builder powered by the Antigravity coding agent. Supports Firebase-backed apps, Workspace integrations, mobile idea capture, native Android app generation, Play test-track publishing, and export to Antigravity.
 - **[Knack](https://www.knack.com/):** Automated code/data-driven dev, optimized for speed/quality/team use cases.
