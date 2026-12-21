@@ -127,6 +127,7 @@
 - **[IBM CodeAssist](https://www.ibm.com/products/watsonx-code-assistant):** AI-powered mainframe developer automation, tailored for regulated industries.
 - **[Tabnine Enterprise](https://www.tabnine.com/):** Private cloud, compliance/security for large teams.
 - **[GitHub Copilot app](https://github.com/features/ai/github-app):** Desktop agent workspace with Copilot Projects for multi-repository parallel agents, Azure DevOps preview and GitHub Enterprise Server (GHES) GA, Browser Use preview and Computer Use (macOS/Windows), isolated worktrees, self-improving automations, and cross-surface cloud sandboxes.
+- **[J&Jo](https://jandjo.com/):** Commercial agentic software factory for teams: coding agents work Jira or GitHub tickets in parallel, questions go to the right role, and by default a named person approves each merge.
 
 
 ## 🔧 Specialized Tools
