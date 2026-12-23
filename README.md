@@ -138,6 +138,7 @@
 - **[Umami](https://umami.is/):** AI-driven frontend optimization/performance analytics.
 - **[TraceRoot AI](https://traceroot.ai/):** Bug location & patch suggestion, automatic root cause.
 - **[Chrome DevTools for agents](https://developer.chrome.com/docs/devtools/agents):** Stable Chrome DevTools MCP server, CLI, and agent skills that let coding agents inspect live browser state, debug runtime issues, emulate users, and run Lighthouse audits before shipping.
+- **[codeai.sh](https://codeai.sh/):** Curated directory of AI coding tools, coding agents, and AI IDEs, comparing pricing, supported models, and licensing.
 - **[CLI-Anything](https://github.com/HKUDS/CLI-Anything):** Open-source framework (Apache-2.0) making desktop applications and software agent-native by wrapping them with structured CLI interfaces (`CLI-Hub`).
 - **[Browser Use / Browser Harness](https://github.com/browser-use/browser-use):** Open-source browser agent infrastructure and CLI (`browser-harness`, MIT) letting Claude Code, Codex, and Cursor operate real logged-in Chrome sessions via CLI, MCP, and skills.
 - **[OpenCLI](https://github.com/jackwener/OpenCLI):** Open-source tool (Apache-2.0) converting websites and logged-in Chrome sessions into deterministic CLIs and browser-use targets for AI agents.
