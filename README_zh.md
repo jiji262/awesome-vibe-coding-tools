@@ -6,7 +6,7 @@
 
 > 精心整理的 AI 编程插件、IDE、开发工具与 workflow 系统列表，通过人工智能提升编程效率。
 
-**调研更新：2026-12-03。** 近期阅读覆盖 2026 年 10 月 5 日至 12 月 3 日；工具补充与生命周期校对也同步处理了改名、归档或停止运营的项目。更新条目均核对官方文档与仓库。
+**调研更新：2026-12-24。** 近期阅读覆盖 2026 年 10 月 5 日至 12 月 24 日；工具补充与生命周期校对涵盖快速演进的 ADE（智能体开发环境）生态、2026 年 12 月模型与移动端新品发布，以及改名、变更许可、归档或停止运营的项目。更新条目均核对官方文档与仓库。
 
 ## 📋 目录
 
@@ -16,7 +16,7 @@
 - [在线开发平台](#-在线开发平台)
 - [企业级解决方案](#-企业级解决方案)
 - [专业工具](#-专业工具)
-- [Agent 工作台与远程控制](#agent-workbenches)
+- [ADE（智能体开发环境）、工作台与远程控制](#agent-workbenches)
 - [CLI 工作流系统与增强套件](#cli-workflow-systems)
 - [工作流系统与规格驱动开发](#workflow-systems)
 - [多智能体编排与协作](#multi-agent-orchestration)
@@ -30,14 +30,14 @@
 
 ## 🚀 AI 增强型 IDE 和编辑器
 
-- **[Grok Build（原 Cursor）](https://cursor.com/):** SpaceX 于 2026 年 8 月完成收购并于 [2026 年 11 月 30 日更名](https://grok.com/news/cursor-is-now-grok-build)后的 SpaceXSI 统一 AI 编程桌面应用。采用脱离 VS Code 内核、基于 Worker 线程重写的新版 Agents Window（面向数十至数百并行智能体），支持多人协作 Projects、双向实时语音通话、在线托管 Live Apps、交互式画布、`@cursor/agent-sdk`、iOS 远控，并继续支持 Grok 与第三方前沿大模型。
-- **[Devin Desktop（原 Windsurf）](https://devin.ai/desktop):** Cognition 整合后的 AI IDE，结合 Devin Local 持久化后台本地会话、多标签 Agent Command Center、Devin Bots 画布管理、强化版 Local Hands 安全护栏、MCP 工具审批控制与内置 Devin Review。
-- **[Kiro](https://kiro.dev/):** AWS 的规格驱动 IDE，也是 Amazon Q Developer IDE 插件的官方继任产品。提供需求/设计/任务工作流、Shared Kiro Crew 团队共享工作区、跨 IDE/CLI/Web 的多端记忆同步、Kiro Enterprise Management 正式版（Policy-as-Code、CloudTrail、OpenTelemetry）、Kiro Reviewer 预览、Amazon Ergo 开源权重模型预览、分类器“Approve for me”自动审批、Remote SSH/Dev Containers/Cloud Sessions、命令沙箱及 Kiro Mobile（Android）。
-- **[Google Antigravity](https://antigravity.google/):** 谷歌的 agent-first 开发平台，涵盖桌面端、IDE、CLI 和 SDK。默认搭载 Gemini 4 Neon，支持 Carbon/Argon + Hydrogen Orchestrator 动态路由、`/swarm` 多子代理协同、交互式 MCP Apps（SEP-1865）、Dynamic Workflows、SSH 远程连接、GitHub PR 实时状态、云端 Remote Agents、语音模式与官方插件市场。
-- **[JetBrains Air](https://www.jetbrains.com/air/):** 在 JetBrains 2026.3 系列 IDE 中达到正式发布（GA），现已作为标准智能体工作区内置。通过 ACP 运行并审查 Junie（含 Eco Mode 与免费 Junie Lite）、Claude Code、Codex、Gemini、GitHub Copilot（支持复用现有订阅）与 OpenCode，提供行级 diff 审查、Git worktree、本地模型支持、Air Cloud、iOS/Android 伴侣应用及 Air Governance 企业治理。
+- **[Grok Build（原 Cursor）](https://cursor.com/):** SpaceX 于 2026 年 8 月完成收购并于 [2026 年 11 月 30 日更名](https://grok.com/news/cursor-is-now-grok-build)后的 SpaceXSI 统一 AI 编程桌面应用。采用脱离 VS Code 内核、基于 Worker 线程重写的新版 Agents Window（面向数十至数百并行智能体），支持多人协作 Projects 及跨 Slack/Teams/Linear/GitHub/Jira 的团队智能体、双向实时语音通话、在线托管 Live Apps、交互式画布、`@cursor/agent-sdk`、iOS 远控，并继续支持 Grok 与第三方前沿大模型。
+- **[Devin Desktop（原 Windsurf）](https://devin.ai/desktop):** Cognition 整合后的 AI IDE，结合 Devin Local 持久化后台本地会话、Claude Opus/Sonnet 5.6 与 GPT-6.3 Astra 支持、多标签 Agent Command Center、Devin Bots 画布管理、强化版 Local Hands 安全护栏、MCP 工具审批控制与内置 Devin Review。
+- **[Kiro](https://kiro.dev/):** AWS 的规格驱动 IDE，也是 Amazon Q Developer IDE 插件的官方继任产品。提供需求/设计/任务工作流、Shared Kiro Crew 团队共享工作区、跨 IDE/CLI/Web 的多端记忆同步、Kiro Enterprise Management 正式版（Policy-as-Code、CloudTrail、OpenTelemetry）、Kiro Reviewer 预览、Amazon Ergo 开源权重模型预览、可配置上下文压缩阈值与优化后的分类器“Approve for me”审批（`1.7.76`）、Remote SSH/Dev Containers/Cloud Sessions、命令沙箱及 Kiro Mobile（Android）。
+- **[Google Antigravity](https://antigravity.google/):** 谷歌的 agent-first 开发平台，涵盖桌面端、IDE、CLI、SDK 与 [Android/iOS 原生移动应用](https://antigravity.google/blog/antigravity-mobile/)（`2026-12-21`，可远控本机构建或云端 Remote Agents，支持单手 diff 审查与命令审批）。默认搭载 Gemini 4 Neon，支持 Carbon/Argon + Hydrogen Orchestrator 动态路由、`/swarm` 多子代理协同、交互式 MCP Apps（SEP-1865）、Dynamic Workflows、SSH 远程连接、GitHub PR 实时状态、语音模式与官方插件市场。
+- **[JetBrains Air](https://www.jetbrains.com/air/):** 在 JetBrains 2026.3 系列 IDE 中达到正式发布（GA），现已作为标准智能体工作区内置。通过 ACP 运行并审查 Junie（含 Eco Mode 与免费 Junie Lite）、Claude Code、Codex、Gemini、GitHub Copilot（支持复用现有订阅）与 OpenCode，提供审批前文件编辑 diff 预览、行级 diff 审查、可折叠推理视图、多项目窗口控制、用量成本估算横幅、Git worktree、本地模型支持、Air Cloud、iOS/Android 伴侣应用及 Air Governance 企业治理。
 - **[腾讯云 CodeBuddy](https://cloud.tencent.com/product/codebuddy):** AI 驱动的 IDE，用于自动化前端/后端/数据库生成，集成多种 LLM 选择和 Figma 转代码功能。
 - **[Trae](https://trae.ai/):** 字节跳动的自动化构建工具，同步 Figma 设计到代码，专门针对小团队的低代码原型开发。
-- **[Zed](https://zed.dev/):** Rust 驱动的 120fps 高速编辑器，通过 Agent Client Protocol（ACP）接入外部 CLI 智能体（Claude、Codex 等），支持单线程模型/思考强度配置、远程项目全局 agent skills、`AGENTS.md` 规范及云端或自托管 Zeta 2.1 编辑预测。
+- **[Zed](https://zed.dev/):** Rust 驱动的 120fps 高速编辑器（`v1.33.0`），通过 Agent Client Protocol（ACP）接入外部 CLI 智能体（Claude、Codex 等），支持子智能体自动上下文压缩与实时选模型、Git 面板统一暂存/未暂存 diff 切换、远程项目全局 agent skills、`AGENTS.md` 规范及云端或自托管 Zeta 2.1 编辑预测。
 - **[Apple Xcode](https://developer.apple.com/xcode/):** 苹果官方 macOS/iOS/Swift 开发 IDE，现已内置智能体编程能力。Xcode 26.3 引入基于 MCP 的原生智能体集成（支持 Claude Agent、OpenAI Codex 等）；Xcode 27 进一步扩展前沿模型选择（含 Gemini）、专属 Intelligence 面板/规划模式与苹果官方策展的开发者 agent skills。
 - **[通义灵码](https://tongyi.aliyun.com/lingma):** 阿里巴巴的旗舰代码助手，支持中英文、主要 IDE 和独立运行。
 - **[百度 Comate](https://comate.baidu.com/):** 多语言支持，50% 真实采用率，支持所有主要 IDE 和插件，端到端开发自动化。
@@ -48,27 +48,27 @@
 
 ## 💻 终端 AI 编程助手
 
-- **[Claude Code](https://claude.ai/code):** Anthropic 的智能体编程工具（[anthropics/claude-code](https://github.com/anthropics/claude-code)），覆盖终端、IDE、桌面端与后台例行任务（`/schedule` 与 webhooks）。支持可单独停止子任务的并行工作流、`/code-review` 读取仓库根目录 `REVIEW.md`、TypeScript Mods、MCP Tasks 与 beta 版 MCP 服务器技能（`server:skill`）、`PreSkillShellCommand` 钩子、`claude mcp add --web`、Chrome DOM/网络检查、`AGENTS.md` 回退读取，以及覆盖 Bedrock/Vertex/Foundry 的 Code Mode。
-- **[Antigravity CLI (`agy`)](https://antigravity.google/cli):** 谷歌面向个人、AI Pro 与 Ultra 订阅的主力终端智能体，提供 Auto 模式、`/plugin` 插件市场、云端远程智能体会话、SSH 图片输入，以及供外部编辑器接入的 `agy acp` 服务模式。
-- **[Gemini CLI](https://github.com/google-gemini/gemini-cli):** 谷歌开源终端智能体，持续面向 Gemini Code Assist Standard/Enterprise 与 API/Vertex 工作流维护，支持 headless 自主计划执行、MCP 集成及容器化 IDE 沙箱桥接。
+- **[Claude Code](https://claude.ai/code):** Anthropic 的智能体编程工具（[anthropics/claude-code](https://github.com/anthropics/claude-code)，`v2.1.358`），覆盖终端、IDE、桌面端与后台例行任务（`/schedule` 与 webhooks）。默认搭载 1M 上下文的 **Claude Opus 5.6** 与 **Claude Sonnet 5.6**（2026 年 12 月 21 日发布，保持 5.5 价位），支持堆叠分支审查、与 Claude Desktop 的会话流转、可单独停止子任务的并行工作流、`/code-review` 读取 `REVIEW.md`、TypeScript Mods、MCP Tasks 与 beta 版 MCP 服务器技能（`server:skill`）、`PreSkillShellCommand` 钩子、Chrome DOM/网络检查、`AGENTS.md` 回退读取，以及覆盖 Bedrock/Vertex/Foundry 的 Code Mode。
+- **[Antigravity CLI (`agy`)](https://antigravity.google/cli):** 谷歌面向个人、AI Pro 与 Ultra 订阅的主力终端智能体，提供 [Agent View](https://antigravity.google/blog/agent-view-in-antigravity-cli/)（`2026-12-17`，在统一终端总控视图追踪本地与 SSH 并行会话）、Auto 模式、`/plugin` 插件市场、云端远程智能体会话、移动端配对、SSH 图片输入，以及供外部编辑器接入的 `agy acp` 服务模式。
+- **[Gemini CLI](https://github.com/google-gemini/gemini-cli):** 谷歌开源终端智能体（`v0.74.1`），持续面向 Gemini Code Assist Standard/Enterprise 与 API/Vertex 工作流维护，支持 headless 自主计划执行、MCP 集成及容器化 IDE 沙箱桥接。
 - **[Aider](https://aider.chat/):** 终端 Git 集成的结对编程工具，高 Swe-bench 分数，专注于补丁和智能代码导航。
 - **[Cosine CLI](https://cosine.sh/cli):** 终端中的自主 AI 工程师，具备完整的本地工具访问能力。能够像真实开发者一样规划、编写、测试和迭代。具备终端和网页之间的跨平台连续性，在真实环境中运行，可访问本地文件、构建和测试。无需切换上下文。
-- **[Goose](https://github.com/aaif-goose/goose):** 开源本地优先智能体，提供桌面端、CLI 和 API，支持多模型服务、MCP 扩展与交互式 MCP App UI、ACP 协议、macOS 沙箱及 Adversary Mode 安全审查。隶属 Linux Foundation 的 Agentic AI Foundation。
+- **[Goose](https://github.com/aaif-goose/goose):** 开源本地优先智能体（`v1.64.0`），提供桌面端、CLI 和 API，支持基于 `models.dev` 的统一 Provider 目录、`PostToolUse` 结果/错误钩子、MCP 扩展与交互式 MCP App UI、ACP 协议、macOS 沙箱及 Adversary Mode 安全审查。隶属 Linux Foundation 的 Agentic AI Foundation。
 - **[Kode CLI](https://github.com/shareAI-lab/Kode-CLI):** 开源多模型 CLI 智能体（原 `Kode`），支持 GLM、Qwen、Kimi、DeepSeek 等。具备多模型协作、专家模型咨询（`AskExpertModel`）、并行子代理处理和 Tab 键快速切换模型。
 - **[Factory CLI](https://factory.ai/product/ide):** 面向终端和 IDE 的 AI Droids，支持多模型（Claude、GPT、Gemini）。具备可调节的自主性级别、百万行代码库的智能搜索和跨平台上下文记忆。原生支持 VS Code、JetBrains、Vim 等，具备企业级安全性。
-- **[OpenCode](https://github.com/anomalyco/opencode):** 开源编程智能体（`v2.x`），提供终端、桌面和 IDE 界面，支持 LSP、多模型服务、桌面端定时/事件驱动 Automations 与插件 HTTP hooks。
+- **[OpenCode](https://github.com/anomalyco/opencode):** 开源编程智能体（`v2.6.7`，并推出 Rust 编写的 `opencode-native` TUI 预览），提供终端、桌面和 IDE 界面，支持 LSP、多模型服务、Responses API 持久化执行（Persistent）模式、Markdown/JSON 会话导出、内联 HTML 预览、桌面端定时/事件驱动 Automations 与插件 HTTP hooks。
 - **[Warp](https://github.com/warpdotdev/warp):** 智能体终端，包含内置编程 Agent，也可运行外部 Claude Code、Codex 等 CLI。客户端现已开源，可选服务另有条款。
-- **[Codex CLI](https://github.com/openai/codex):** OpenAI 开源终端编程智能体，默认开启 TUI 工作区视图，支持远控与设备配对（`/rc`、`/remote`）、共享 MCP 连接、阻断式 `PreToolUse` hooks、自定义对齐 `/statusline`、GPT-6.2 Sol/Astra 模型、智能体托管 Git worktree、模块化 `SKILL.md` 技能与 `--oss` 本地 Ollama/LM Studio 执行。
+- **[Codex CLI](https://github.com/openai/codex):** OpenAI 开源终端编程智能体（`rust-v0.180.0`），接入 **GPT-6.3 Astra**（持久化模式与原生音视频理解）并与 ChatGPT 合并共享用量池。支持在 `codex exec`/`codex review` 中设置 `--effort`/`--verbosity`/`--reasoning-summary`、合资格 `workspace-write` 会话默认自动审批审查、默认 TUI 工作区视图、远控与设备配对（`/rc`、`/remote`）、共享 MCP 连接、阻断式 `PreToolUse` hooks、智能体托管 Git worktree、模块化 `SKILL.md` 技能与 `--oss` 本地 Ollama/LM Studio 执行。
 - **[GitHub Copilot CLI](https://github.com/features/copilot/cli):** GitHub 终端原生编码智能体，支持 Copilot Fusion 多模型路由、`/plan`、`/permissions assisted` 智能审批、`/code` 一键转入 VS Code、`/settings` 面板、Browser Use 插件预览、企业沙箱网络/自定义 CA 控制、本地模型发现、MCP/plugins/skills 与跨端云会话控制。
 - **[Junie CLI](https://github.com/JetBrains/junie):** JetBrains 面向终端、IDE 与 CI/CD 流水线的 AI 编程智能体，支持多厂商前沿大模型、向运行中子智能体直接发消息及 MCP 集成。
 - **[Crush](https://github.com/charmbracelet/crush):** Charmbracelet 的智能体，多模型和 LSP，高度可定制的终端编码。
 - **[Grok Build TUI（原 Cursor CLI）](https://cursor.com/cli):** Grok Build 的配套终端智能体（[官方文档](https://docs.x.ai/build/overview)），将 SpaceXSI TUI 与 Cursor 智能体框架及第三方模型整合，支持规划模式、子智能体、worktree、远程控制、无头 CI 脚本、MCP、hooks 与 skills。
-- **[Devin CLI](https://cli.devin.ai/):** Cognition 官方终端编程智能体，将 Devin 工作流直接带入本地开发者终端。
+- **[Devin CLI](https://cli.devin.ai/):** Cognition 官方终端编程智能体，将 Devin 工作流、Claude Opus/Sonnet 5.6 与 GPT-6.3 Astra 直接带入本地开发者终端。
 - **[ZCode](https://github.com/zai-org/ZCode):** Z.ai 开源编程智能体运行框架（Apache-2.0），涵盖桌面应用、Web 界面与终端 Agent CLI，支持 GLM-5.4 及可扩展多模型工作流。
-- **[Kimi Code CLI](https://github.com/MoonshotAI/kimi-code):** 月之暗面（Moonshot AI）开源终端编程智能体（MIT，已归档仓库 `MoonshotAI/kimi-cli` 的继任项目）。
-- **[Mistral Vibe](https://github.com/mistralai/mistral-vibe):** Mistral 开源的极简 CLI 编程智能体（Apache-2.0）。
+- **[Kimi Code CLI](https://github.com/MoonshotAI/kimi-code):** 月之暗面（Moonshot AI）开源终端编程智能体及配套桌面应用（`kimi-code-desktop`，MIT，已归档仓库 `MoonshotAI/kimi-cli` 的继任项目）。
+- **[Mistral Vibe](https://github.com/mistralai/mistral-vibe):** Mistral 开源的极简 CLI 编程智能体（`v3.2.9`，Apache-2.0），支持 `vibe-acp` 接入外部 ADE。
 - **[Groq Code CLI](https://github.com/build-with-groq/groq-code-cli):** 可扩展插件框架，CLI 工作流自动化，完全可定制。
-- **[Amp](https://ampcode.com/):** 从 Sourcegraph 独立拆分（Amp Frontier Corp.）的前沿编程智能体与开发环境，在隔离云端虚拟机（“Orbs”）或本地 runner 中执行自主任务，提供 Mac 应用、多人协作 Spaces、CLI 与多模型路由。
+- **[Amp](https://ampcode.com/):** 从 Sourcegraph 独立拆分（Amp Frontier Corp.）的前沿编程智能体与开发环境，在可热切换的临时云端虚拟机（“Orbs”）中执行自主任务并自动保留未提交改动，支持 Orb 内网页浏览、GitLab 与 GitHub 集成、Threads HTTP API、Mac 与 Apple Watch 应用、多人协作 Spaces、CLI 与多模型路由。
 - **[iflow CLI](https://github.com/iflow-ai/iflow-cli):** 智能工作流自动化CLI工具，为开发者提供AI驱动的任务编排和终端中的简化开发流程。
 - **[Qoder CLI](https://qoder.com/cli):** Qoder 的命令行版本，将智能代码生成和 AI 编程辅助带到终端，支持多语言和智能重构功能。
 - **[qwen-code](https://github.com/QwenLM/qwen-code):** 阿里云开发的终端编程智能体，生活在数字世界中。具备全代码库感知、OAuth 认证、多模型支持和强大的代码理解能力。支持代码生成、调试和重构，拥有 100 万上下文窗口和视觉模型集成。
@@ -79,7 +79,7 @@
 
 ## 🔌 VS Code 扩展插件
 
-- **[GitHub Copilot](https://github.com/features/copilot):** 全流程智能体交付助手，内置跨 VS Code、github.com、Visual Studio 与 GitHub Mobile 的 Copilot Fusion 多模型编排（Single、Cascade、Critique）、VS Code Agents Window、Browser Use 预览（Chrome/Edge 隔离标签组）、面向 skills/MCP/agents 的 GitHub Copilot Evals 预览、自适应强度的 Copilot Code Review、手机远控本地智能体与托管 MCP 连接器。
+- **[GitHub Copilot](https://github.com/features/copilot):** 全流程智能体交付助手，内置跨 VS Code、github.com、Visual Studio 与 GitHub Mobile 的 Copilot Fusion 多模型编排（Single、Cascade、Critique），支持 Claude Opus/Sonnet 5.6、GPT-6.3 Astra、Gemini Helium、Kimi K3.1 Pro 及 GPT-Ada 私有预览（`2026-12-21`）。提供 VS Code Agents Window、Adaptive/Max 档位 Copilot Code Review 与 Secret Protection AI Scan 正式版（`2026-12-15`）、Browser Use 预览、GitHub Copilot Evals 预览、手机远控本地智能体与托管 MCP 连接器。
 - **[Cline](https://github.com/cline/cline):** 自主 AI 智能体，具备文件/网络编辑功能，完全开源可扩展，支持 CLI 模式。
 - **[Continue](https://github.com/continuedev/continue):** 开源编程智能体与 IDE 扩展，支持自定义模型、内联代码对话、仓库上下文与 CLI/CI 工作流。
 - **[RooCode](https://github.com/RooCodeInc/Roo-Code):** 多智能体 VS Code 扩展，已于 2026 年 5 月 15 日归档，原团队转向云端智能体 [Roomote](https://roomote.dev/)；社区分支由 [Zoo Code](https://github.com/Zoo-Code-Org/Zoo-Code) 继续维护。
@@ -97,23 +97,23 @@
 - **[Cosine](https://cosine.sh/):** 由 Genie 2 驱动的自主 AI 编码代理，设计用于端到端完成任务而无需人工监督。具备异步任务分配、多智能体部署，以及与 Slack、Jira、Linear 的工作流集成。在 SWE-Lancer 基准测试中达到 72%，在生产级任务中领先。
 - **[v0 (Vercel)](https://v0.app/):** 基于 Vercel Sandbox 虚拟机预览的自然语言 React/shadcn UI 与全栈应用构建平台，支持自动创建 Git 分支/PR 工作流、v0 Skills、全库 `Security Check` 漏洞审计、Slack MCP 集成与 ChatGPT Business 账号联动。
 - **[Bolt.new (StackBlitz)](https://bolt.new/):** 基于 WebContainers 的浏览器内全栈应用创建与部署，提供可视化版本历史、Expo 移动应用导出和团队级 token 用量管理，无需本地工具。
-- **[Lovable](https://lovable.dev/):** 默认采用 TanStack Start 框架的自然语言全栈应用构建平台，支持 Lovable Cloud MCP、权限/RLS 安全审计，以及企业级 AWS/Azure BYOC 私有网络部署。
+- **[Lovable](https://lovable.dev/):** 默认采用 TanStack Start 框架的自然语言全栈 Web 与[原生 iOS/Android 移动应用](https://lovable.dev/blog/create-native-mobile-apps-with-lovable)构建平台，全部项目预览现已迁至 Rust 原生开发服务器 [OJ](https://lovable.dev/blog/every-lovable-preview-now-runs-on-oj)，支持 Lovable Cloud MCP、权限/RLS 安全审计，以及企业级 AWS/Azure BYOC 私有网络部署。
 - **[Replit AI Agent/Ghostwriter](https://replit.com/ai):** 浏览器 IDE 与 Cloud Agents，支持多语言编程、性能/监控子智能体，以及面向团队仓库提交可审查 PR。
 - **[Google AI Studio](https://aistudio.google.com/):** 由 Antigravity coding agent 驱动的 prompt-to-production 应用构建平台。支持 Firebase 后端、Workspace 集成、移动端灵感捕获、原生 Android 应用生成、Play 测试轨发布，以及导出到 Antigravity。
 - **[Knack](https://www.knack.com/):** 自动化代码/数据驱动开发，针对速度/质量/团队用例优化。
 - **[CodeWP](https://codewp.ai/):** WordPress 的 AI 网站构建器，端到端生成和部署。
 - **[Figma Make](https://www.figma.com/):** Figma 的 AI 驱动功能，通过自然语言提示创建功能性原型和 Web 应用。自动生成前端和后端代码，并支持 Supabase 集成。
 - **[Base44](https://base44.com/):** 被 Wix 收购的 AI 无代码平台，支持自然语言对话、Figma 画板导入与 URL 转应用，内置数据库、认证、存储、分析和邮件功能。
-- **[Conductor](https://conductor.build/):** 本地与云端多智能体工作台（现为 **Conductor from Meta**；加入 Meta 后曾一度宣布关闭 Conductor Cloud，随后团队[更新公告](https://www.conductor.build/announcement)确认将继续开发 Conductor）。在隔离 Git worktree 或云端 microVM 沙箱中并行运行 Claude Code、Codex、Cursor、OpenCode 及 Meta 的 Muse Code，并支持多人实时协作工作区。
+- **[Conductor](https://conductor.build/):** 本地与云端多智能体 ADE（现为 **Conductor from Meta**，`0.107.x`；加入 Meta 后曾一度宣布关闭 Conductor Cloud，随后团队[更新公告](https://www.conductor.build/announcement)确认将继续开发 Conductor）。在隔离 Git worktree 或云端 microVM 沙箱中并行运行 Claude Code、Codex、Google Antigravity、Cursor、OpenCode 及 Meta 的 Muse Code / 免费 Muse Ember 1.1，提供持久化管理智能体（[Conductors](https://www.conductor.build/changelog/0.107.0-introducing-conductors)）、支持语音模式的 iOS [远程控制正式版](https://www.conductor.build/changelog/0.106.0-remote-control)、既有会话导入及多人实时协作工作区。
 - **[Aura](https://www.aura.build/):** AI 增强的开发平台，提供实时协作、智能代码分析和自动化优化，用于构建高性能应用。
 - **[Verdent](https://www.verdent.ai/):** 基于云的 AI 开发平台，专注于可持续和高效的应用开发，具备 AI 驱动的代码审查和性能优化。
 
 ## 🏢 企业级解决方案
 
 - **[Codex (OpenAI)](https://openai.com/codex/):** 云智能体，CLI，私有部署，具备审计/安全选项的综合代码生成。
-- **[Devin (Cognition)](https://devin.ai/):** 自主软件工程师平台，包含可带领多个并行子 Devin 协同推进目标的 Devin Bots、SWE-2.1 与 SWE-2 Flash 模型、AWS Transform 原生集成、配备 NVIDIA T4 GPU 的云端虚拟机、Devin Review 2.0、Devin Security 漏洞扫描、Devin Apps 云端托管以及捆绑的 Devin Desktop 席位。
+- **[Devin (Cognition)](https://devin.ai/):** 自主软件工程师平台，包含 [Devin Mobile](https://devin.ai/mobile)（iPhone/iPad App Store 正式上线与 Android 公开测试，支持实时语音与手机端 PR 合并）、带目标与预算控制的 Devin Bots、Claude Opus/Sonnet 5.6、GPT-6.3 Astra、SWE-2.1 与 SWE-2 Flash 模型、AWS Transform 原生集成、配备 NVIDIA T4 GPU 的云端虚拟机、Devin Review 2.0、Devin Security 漏洞扫描、Devin Apps 云端托管以及捆绑的 Devin Desktop 席位。
 - **[Replit](https://replit.com/):** 多智能体工作空间，自然语言生成，多用户协作。
-- **[Jules (Google)](https://jules.google/):** 谷歌异步 GitHub 编程智能体；已于 2026 年 11 月 12 日进入只读模式，将于 2026 年 12 月 31 日正式关闭，后台智能体能力已整合进 [Google Antigravity](https://antigravity.google/)，可通过 `@google/jules` 导出数据。
+- **[Jules (Google)](https://jules.google/):** 谷歌异步 GitHub 编程智能体；已于 2026 年 11 月 12 日进入只读模式，正处于 2026 年 12 月 31 日永久关闭前的最后一周，后台智能体能力已整合进 [Google Antigravity](https://antigravity.google/)，可通过 `@google/jules` 导出数据。
 - **[Open SWE (LangGraph)](https://swe.langchain.com/):** 开源企业智能体平台，工作流可定制性。
 - **[OpenHands / Agent Canvas](https://github.com/OpenHands/OpenHands):** 可自托管的 Agent 控制中心，支持 OpenHands 与外部 Claude Code、Codex、Pi、OpenCode、ACP Agent，以及本地/Docker/远程后端和定时、事件驱动的自动化。
 - **[Coder Agents](https://coder.com/blog/introducing-coder-agents):** 内置在 Coder control plane 中的自托管、模型无关 coding agents。集中管理模型、提示词、工作区、用量、MCP、skills、subagents 和后台执行，可运行在客户自有基础设施上。
@@ -152,36 +152,51 @@
 
 
 <a id="agent-workbenches"></a>
-## 🖥️ Agent 工作台与远程控制
+## 🖥️ ADE（智能体开发环境）、工作台与远程控制
 
-涵盖本机 CLI 工作区、任务控制台和手机桥接。详见 [63 个项目的功能对照](docs/agent-workspaces_zh.md)，包含注明日期的 GitHub 星数、Agent/模型切换、手机可用性、许可和维护状态；配置同步本身不代表手机遥控。
+涵盖 ADE（Agentic Development Environments）、本机多 CLI 工作台、任务控制台与手机/IM 桥接，通过在隔离 Git worktree 或沙箱中并行编排智能体、统一 diff 审查与跨端远控来支撑多代理协作。详见 [76 个 ADE 与工作台项目功能对照](docs/agent-workspaces_zh.md)，包含注明日期（`2026-12-24`）的 GitHub 星数、Agent/模型切换、手机可用性、许可和维护状态；配置同步本身不代表手机遥控。
 
-- **[Orca](https://github.com/stablyai/orca):** 多 CLI 开发工作台，集成独立 worktree、SSH、diff 审查、MCP 支持、浏览器与 iOS/Android 伴侣；结构化聊天和手机端仍为实验性/beta。
-- **[T3 Code](https://github.com/pingdotgg/t3code):** 通过桌面/Web/手机控制已装 CLI 并复用已有订阅；已支持多仓库项目、持久化 Workflows（beta）、跨机 Linked threads、原生线程恢复、T3 Connect 主机设备授权，以及保留应用线程的预算内跨 Provider 上下文交接。
+- **[Orca](https://github.com/stablyai/orca):** 多 CLI ADE（`v1.4.321`，209.9k★），集成隔离 Git worktree、[Orca Bots](https://orca.dev/bots)（由聊天、邮件、issue 或日程触发）、多仓库项目、Ghostty 级可拖拽终端、Design Mode（点选 DOM 注入提示）、AI Diff 归因、Linear/Jira 抽屉、SSH、MCP、`orca` CLI，以及已上架 App Store / Google Play 的 beta 伴侣端。
+- **[T3 Code](https://github.com/pingdotgg/t3code):** 桌面/Web/手机 ADE（`v0.1.17`，110.4k★），控制已装 CLI 并复用已有订阅；已支持多仓库项目、持久化 Workflows（beta）、线程分组与独立窗口（beta）、Subagents 面板、语音笔记、终端浏览器跳转、Broadcast 模式（beta）、跨机 Linked threads、原生线程恢复、T3 Connect 主机设备授权，以及保留应用线程的预算内跨 Provider 上下文交接。
 - **[AionUI](https://github.com/iOfficeAI/AionUi):** 通过 ACP 或适配器发现已装 CLI 的桌面/WebUI Cowork 应用，支持选模型与消息渠道远控；独立会话不代表跨 Agent 上下文移交。
-- **[Multica](https://github.com/multica-ai/multica):** 桌面自动检测本机 CLI 运行时，提供 issue 派发、小队、运行记录与审查。源码可见、许可有附加限制；iOS 当前需从源码构建。
-- **[Paseo](https://github.com/getpaseo/paseo):** 自动发现原生 CLI Provider 的桌面/手机多主机工作台；`v0.19.0` 已支持基于主机持久化 SQLite 时间线（`paseo.db`）的会话内跨 Provider 切换（带预算内上下文交接与分段回退）以及重启不丢失的消息队列。
-- **[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator):** 本机 CLI 检测、worktree、任务、审查和 iOS/Android 控制；支持空闲本地会话的 Agent/模型切换，历史移交受预算限制。
-- **[Paradev（原 Superset）](https://github.com/ParadevAI/Paradev):** 开源 CLI Agent IDE（已从 Elastic-2.0 改为 MIT 许可），提供逐任务 worktree、终端、diff/PR 审查、内置预览与新会话接力。macOS 为主，iPhone/iPad 与自动化任务需 Pro。
+- **[Multica](https://github.com/multica-ai/multica):** 桌面自动检测本机 CLI 运行时（`v0.17.3`），提供 issue 派发、结构化提问卡片、小队、运行记录与审查。源码可见、许可有附加限制；iOS 当前需从源码构建。
+- **[Paseo](https://github.com/getpaseo/paseo):** 自动发现原生 CLI Provider（含基于 `vibe-acp` 的 Mistral Vibe）的桌面/手机多主机 ADE（`v0.22.4`）；支持基于主机持久化 SQLite 时间线（`paseo.db`）的会话内跨 Provider 切换（带预算内上下文交接与分段回退）、重启不丢失队列及可选推送预览隐藏。
+- **[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator):** 本机 CLI 检测（`v0.16.2`）、worktree、任务、审查和 iOS/Android 控制；支持空闲本地会话的 Agent/模型切换，历史移交受预算限制。
+- **[Paradev（原 Superset）](https://github.com/ParadevAI/Paradev):** 开源 CLI Agent ADE（`desktop-v2.0.x`，已从 Elastic-2.0 改为 MIT 许可），提供逐任务 worktree、终端、diff/PR 审查、内置预览与新会话接力。macOS 为主，iPhone/iPad 与自动化任务需 Pro。
 - **[CloudCLI / Claude Code UI](https://github.com/siteboon/claudecodeui):** Claude、Codex、Cursor、OpenCode 的自托管 Web/PWA，提供自动会话发现、聊天、终端、文件和 Git 工具。
 - **[Happy](https://github.com/slopus/happy):** 复用订阅、可配置原生执行引擎的桌面/手机 Agent 工作台；默认使用自有 Agent 循环，不兼容切换通过上下文交接完成。
-- **[OpenBot](https://github.com/nightly-labs/openbot):** 本地优先的持久化 AI 队友桌面工作台，通过 ACP 运行本机 Codex、Claude Code、Grok CLI、OpenCode、Gemini、Cursor CLI、Cline CLI、Kimi Code、Devin CLI、Copilot CLI 与 Mistral Vibe，集成内置浏览器、任务队列与 WebRTC Web/iPhone 访问。采用 PolyForm Noncommercial 1.0.0（商业用途需另购授权）。
+- **[OpenBot](https://github.com/openbot-hub/openbot):** 本地优先的持久化 AI 队友桌面工作台（由 `nightly-labs/openbot` 迁移，`v0.95.0`），通过 ACP 运行本机 Codex、Claude Code、Grok CLI、OpenCode、Gemini、Cursor CLI、Cline CLI、Kimi Code、Devin CLI、Copilot CLI 与 Mistral Vibe，集成内置浏览器、任务队列与 WebRTC Web/iPhone 访问。采用 PolyForm Noncommercial 1.0.0（商业用途需另购授权）。
+- **[OpenChamber](https://github.com/openchamber/openchamber):** MIT 开源 ADE（`v2.12.0`，14k★），覆盖桌面、Web/PWA、VS Code、iOS TestFlight 与 Android APK，内置 OpenCode 并通过 Claude Agent 连接本机 Claude Code，支持 Lead 领队编排、Session Goals、多模型并行对比、worktree 与社区扩展生态。
 - **[Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio):** 本机多 CLI 桌面/Web 工作台，支持自动检测、复用原生配置和 App relay；BUSL-1.1，商业用途有限制。
 - **[Omnigent](https://github.com/omnigent-ai/omnigent):** 多 harness CLI 运行时，支持共享会话、UI、会话内选模型，以及终端/浏览器/手机访问；原生终端 wrapper 不支持 Windows。
-- **[SoduWork](https://github.com/mdiri-ai/SoduWork):** MIT 许可的自托管团队多 harness 工作台（支持 Pi、OpenCode、DeepSeek Harness、Qwen Code、Kimi Code、Codex），文档说明支持会话中切换 harness 并保留历史与工作区，以及云端交接；Web 与移动端开发中。
+- **[SoduWork](https://github.com/mdiri-ai/SoduWork):** 自托管团队多 harness 工作台（支持 Pi、OpenCode、DeepSeek Harness、Qwen Code、Kimi Code、Codex），文档说明支持会话中切换 harness 并保留历史与工作区以及云端交接；采用 MITNC-1.0（`MIT + NO CLAUDE 许可`，排除 Anthropic 及关联方）；Web 与移动端开发中。
+- **[Terax](https://github.com/crynta/terax-ai):** 轻量 Rust/Tauri 2 终端优先 ADE（Apache-2.0，9.5k★），直接运行未修改的本机 Claude Code 与 Codex 并支持互相拉起会话与任务交接，内置 Git 图谱、worktree、diff 审查与本地服务自动 Web 预览。
 - **[Coucou](https://github.com/Louis-CFM/coucou):** Mac 刘海区（及 Windows/Linux 顶栏）与 iPhone（TestFlight，基于 iCloud 实时活动/灵动岛）及 Android（局域网 APK）伴侣，用于监控和审批 Claude Code、Codex、Cursor、Gemini CLI、Antigravity 与 Copilot 会话。代码 MIT，品牌与素材保留所有权利。
-- **[Emdash](https://github.com/generalaction/emdash):** 跨平台工作台，检测已装 CLI，集成并行 worktree、聊天/终端视图、审查和 SSH 开发。
+- **[Emdash](https://github.com/generalaction/emdash):** 跨平台 ADE，检测已装 CLI，集成并行 worktree、Linear/GitHub/Jira/GitLab 工单导入、聊天/终端视图、审查和 SSH 开发。
+- **[Orkas](https://github.com/Orkas-AI/Orkas):** 本地优先桌面 AI 团队（MIT，5.4k★），由 Commander 调度内置专家智能体并与本机已装 Claude Code、Codex、OpenCode、OpenClaw 与 Hermes-Agent 协同。
+- **[Omnara](https://github.com/omnara-ai/omnara):** 开源可自托管的托管式 Agent 平台与 SDK（Apache-2.0，3.5k★），可在任意模型与机器上运行智能体，内置工具、密钥、权限与实时流式输出。
 - **[Nimbalyst](https://github.com/nimbalyst/nimbalyst):** Crystal 的后继项目，提供 Claude/Codex 可视化工作区、并行会话、worktree、文档/代码编辑、审查与 iPhone/iPad 控制。
 - **[bb](https://github.com/get-bb/bb):** 多 CLI IDE，支持共享服务器、执行主机、Web/桌面访问和 Android alpha；换 Provider 会在同工作区创建引用旧 thread 的新 thread。
 - **[CodePilot](https://github.com/op7418/CodePilot):** 支持 Claude、Codex 与 Antigravity（`agy`）运行时、多 API Provider 与消息平台桥接；聊天首次执行后锁定运行时。BUSL-1.1。
 - **[HAPI](https://github.com/tiann/hapi):** CLI wrapper 与自托管 Web/PWA/Telegram 会话控制；支持 Claude/Codex 模型控制，具体限制依运行时而定。
 - **[Happier](https://github.com/happier-dev/happier):** 已装 CLI 发现与加密的桌面/Web/手机控制；文档中的同会话跨 Agent 接力尚未进入发布版。
-- **[Antumi](https://github.com/flyhero/antumi):** 本地优先 CLI 工作台，提供 Agent/模型切换、可见历史交接、任务、worktree、额度与定时，并提供端到端加密的 Android APK 与鸿蒙（HarmonyOS）手机端。
+- **[Synara](https://github.com/Emanuele-web04/synara):** 本地优先 MIT 桌面 ADE（2.5k★），复用本机已装 Codex、Claude Code、Cursor 等运行环境，提供托管 Git worktree、自动化、作用域 MCP 与文档化的 Provider 交接。
+- **[Kettu](https://github.com/KettuAI/Kettu):** 本地优先桌面 ADE（`v0.1.105`，2.2k★），支持 50 个编程智能体（原生接入 Claude Code、Codex、OpenCode、Pi、Cline、DeepSeek Harness、ZCode + 43 个 ACP harness），提供最多 9 分屏、自动 worktree、diff/命令审批卡片、交互制品预览、远程桌面串流、插件市场，以及端到端加密的 iOS（TestFlight）、Android APK、社区鸿蒙 NEXT 与 Web 客户端。AGPL-3.0 附 `affectUI` 豁免；插件 API 为 MIT。
+- **[CLI Agent Orchestrator (AWS Labs)](https://github.com/awslabs/cli-agent-orchestrator):** Apache-2.0 的 tmux 多智能体编排器（`v2.6.0`），在隔离 tmux 会话中协调 Kiro CLI、Claude Code、Codex CLI 与 Antigravity CLI 并支持主管/子代理交接。
+- **[Agent Deck](https://github.com/asheshgoplani/agent-deck):** MIT 许可的 tmux TUI 编排器（`v1.16.46`），覆盖 Claude Code、Codex、Gemini CLI、Antigravity、OpenCode、Kimi 与 Pi，支持分组、会话分叉、Git worktree、成本追踪与跨会话消息发送。
+- **[Antumi](https://github.com/flyhero/antumi):** 本地优先 CLI 工作台（已变更为 AGPL-3.0 许可），提供 Agent/模型切换、可见历史交接、任务、worktree、额度与定时，并提供端到端加密的 Android APK 与鸿蒙（HarmonyOS）手机端。
+- **[CCManager](https://github.com/kbwo/ccmanager):** MIT 许可的 worktree 优先 CLI 会话管理器（无需 tmux），支持 Claude Code、Gemini CLI、Codex CLI、Cursor Agent、Copilot CLI、Cline CLI、OpenCode 与 Kimi CLI，支持跨 worktree 复制 Claude 会话数据。
+- **[Parallel Code](https://github.com/johannesjo/parallel-code):** MIT 许可的本地 macOS/Linux 桌面 ADE（`v7.2.0`），在独立 Git worktree（可选 Docker）中并行运行已装 Claude Code、Codex、OpenCode、Copilot CLI 与 Antigravity CLI，并支持扫码配对手机浏览器与 Android App 远控。
+- **[TaroBird](https://github.com/cloveric/tarobird):** 开源自托管 IM 风格 ADE（`v1.14.1`，AGPL-3.0），直接调度官方本机 CLI（Codex、Claude Code、DeepSeek Harness、Kimi Code、Antigravity、Pi、OpenCode `opencode acp`），支持多主机私网、多 Bot 群聊、ADHD 多窗格面板（最多 12 格）、可视化 Bot 间工作流画布、Superagent 委派、远程控屏，以及原生 macOS、Windows、Linux、iOS（App Store）、Android（Google Play）与 Web 端。
 - **[Herdr](https://github.com/herdrdev/herdr):** 持久化终端运行时，识别运行中 Agent，支持会话恢复、SSH 与 Agent 消息；进程识别与扫描已装 CLI 不同。
 - **[cmux](https://github.com/manaflow-ai/cmux):** 原生 macOS 终端工作区，包含 Agent 通知、浏览器与自动化 API；iOS 为付费 beta，服务器目录与客户端采用不同许可。
 - **[cc-connect](https://github.com/chenhg5/cc-connect):** 将已装编程 CLI 接入微信、飞书、Telegram、Slack 等消息平台；切会话/API Provider 的命令不代表跨 CLI 上下文迁移。
 - **[VibeTunnel](https://github.com/amantus-ai/vibetunnel):** 通过浏览器和手机控制已有终端会话及编程 CLI；定位为终端桥接，不是结构化跨 Agent 聊天工作台。
 - **[CC Switch](https://github.com/farion1231/cc-switch):** 桌面 CLI/Provider 配置、安装、MCP、Skills、用量与会话工具；是配套配置管理器，不是统一对话运行时。
+- **[GitKraken Kepler](https://www.gitkraken.com/kepler):** 商业独立多仓库 ADE（“智能体驱动开发的总控台”），以可视化 Agent Graph 跨 Jira、Linear、GitHub、GitLab 与 Azure DevOps 编排模型/引擎无关的编码会话（Claude Code、Codex、Copilot、Cursor、OpenCode）。
+- **[Intent (Augment Code)](https://intentapp.dev/):** 商业桌面 ADE，围绕“协调者—实现者—验证者”活规格流水线，在隔离 Git worktree 中并行调度编程智能体（Augment `auggie`、Claude Code、Codex）并设置人工审批检查点。
+- **[Agentastic](https://www.agentastic.dev/):** 商业原生 macOS 多智能体 ADE，支持 50+ 编程智能体在隔离 Git worktree 或 Apple/Docker 容器中运行，集成编辑器、终端、浏览器自动化与智能体审查。
+- **[Awesome ADE](https://github.com/kyrolabs/awesome-ade):** 开源 ADE 精选目录，按 5 层技术栈（Harness、Orchestrator、Isolation、Surface、Context）梳理 TUI、tmux 框架、桌面应用、Web 控制台与沙箱工具。
 
 <a id="cli-workflow-systems"></a>
 ## 🧰 CLI 工作流系统与增强套件
@@ -218,6 +233,7 @@
 ## 🤖 多智能体编排与协作
 
 - **[affaan-m/ECC](https://github.com/affaan-m/ECC)：** 面向 Claude Code、Codex、OpenCode、Cursor 等的智能体编排与性能优化系统（原 `everything-claude-code`），涵盖 skills、memory、安全与研究优先开发。
+- **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)：** MIT 开源智能体元框架（`v3.88.1`，85.1k★），用于部署协同多智能体集群与长程自主工作流。
 - **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)：** 把完整 AI agency 带到你手边：从前端专家到社区运营、从创意注入到现实校验，每个智能体都有明确人格、流程与交付物。
 - **[wshobson/agents](https://github.com/wshobson/agents)：** 面向 Claude Code 的智能自动化与多智能体编排。
 - **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)：** 可自托管的 Agent 团队控制台，提供角色、任务、预算、审批、定时和本机 Claude/Codex adapters；Agent 聊天仍为实验性。
@@ -286,6 +302,16 @@
 
 | 发布日期 | 文章 | 实践价值 |
 | --- | --- | --- |
+| 2026-12-22 | [Every Lovable preview now runs on OJ](https://lovable.dev/blog/every-lovable-preview-now-runs-on-oj) | 完成从 Vite 向 Rust 原生开发服务器 OJ 的全面迁移，显著加快智能体实时预览启动与迭代速度。 |
+| 2026-12-21 | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 发布 1M 上下文的 Claude Opus 5.6（长程智能体编程、空间/视觉与电脑操控）与 Sonnet 5.6（claude.ai 新默认模型），保持 5.5 价位并同步上线 Claude Code `v2.1.354`、Devin、Conductor 与 GitHub Copilot。 |
+| 2026-12-21 | [Introducing Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | 推出原生移动端总控应用，可配对本机 Antigravity 桌面/CLI/IDE 会话或启动云端 Remote Agents，支持单手 diff 审查与命令审批。 |
+| 2026-12-21 | [GPT-Ada is now in private preview for GitHub Copilot](https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) | OpenAI 面向复杂代码库长程多智能体协作的编码模型 GPT-Ada 在 GitHub Copilot 开启私有预览。 |
+| 2026-12-21 | [Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin](https://devin.ai/blog/claude-opus-5-6-sonnet-5-6) | 在 FrontierCode 2.0 基准中，Opus 5.6（57.6%，$3.12/任务）与 Sonnet 5.6（52.1%，$1.61/任务）分列前两位，并已上线 Devin Desktop、CLI 与 Cloud 预览。 |
+| 2026-12-18 | [0.107.0: Introducing Conductors](https://www.conductor.build/changelog/0.107.0-introducing-conductors) | 推出可启动并监管多个子工作区与会话的持久化管理智能体（Conductors），承接 [Remote control 正式版（`0.106.0`）](https://www.conductor.build/changelog/0.106.0-remote-control)与 [Antigravity 集成（`0.103.0`）](https://www.conductor.build/changelog/0.103.0-antigravity-in-conductor)。 |
+| 2026-12-17 | [Introducing Agent View in Antigravity CLI](https://antigravity.google/blog/agent-view-in-antigravity-cli/) | 在 `agy` 中引入统一终端总控视图，集中追踪本地与 SSH 并行会话、快速发现等待审批的提示并避免终端关闭丢失进度。 |
+| 2026-12-17 | [Create native mobile apps with Lovable](https://lovable.dev/blog/create-native-mobile-apps-with-lovable) | 将 Lovable 从 Web 应用扩展至自然语言构建、云设备或真机测试并发布原生 iOS 与 Android 应用。 |
+| 2026-12-11 | [Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | 发布具备原生音视频感知与 Codex 持久化模式的旗舰推理/编程模型，显著降低单个合入任务的 token 成本（同步见 [Devin 评测](https://devin.ai/blog/gpt-6-3-astra)）。 |
+| 2026-12-07 | [Multiplayer Agents Everywhere you Work](https://cursor.com/changelog/multiplayer-slack) | 将团队共享智能体延伸至 Slack、Microsoft Teams、Linear、GitHub 与 Jira，支持多人共同 @ 调度、纠偏与审查云端运行。 |
 | 2026-12-02 | [Introducing Devin in AWS Transform: From modernized code to production on AWS](https://devin.ai/blog/devin-in-aws-transform) | 直接在 AWS Transform 迁移任务中启动 Devin 会话，执行端到端测试、修复回归并提交可审查 PR 直至上线。 |
 | 2026-12-02 | [Devin Gets a GPU](https://devin.ai/blog/devin-gets-a-gpu) | 为 Devin Cloud 虚拟机引入 NVIDIA T4 GPU 支持，使自主智能体可编译、渲染并可视化测试图形、游戏、机器学习与科学计算任务。 |
 | 2026-12-01 | [Amazon Ergo is now available in Kiro](https://kiro.dev/blog/ergo/) | 亚马逊 1M 上下文开源权重软件工程模型 Ergo 在 Kiro 开启预览（1.2x 积分倍率），适合高频低成本智能体迭代。 |
