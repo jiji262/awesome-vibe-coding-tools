@@ -155,6 +155,7 @@
 - **[BlackBox AI](https://blackbox.ai/):** Code completion plus security scan all-in-one.
 - **[ColDeco](https://coldeco.ai/):** Visual AI-generated code inspection and review.
 - **[IntelliDev](https://intellidev.ai/):** ML-powered terminal workflow assistant for devs/logs/tasks.
+- **[CloneSite](https://clonesite.dev/):** Hosted MCP server and CLI that measures a public web page so Claude Code, Codex, or Cursor can rebuild it as code with your own name, words, and pictures, then scores the result against the original.
 
 
 <a id="agent-workbenches"></a>
