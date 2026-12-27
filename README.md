@@ -155,6 +155,7 @@
 - **[BlackBox AI](https://blackbox.ai/):** Code completion plus security scan all-in-one.
 - **[ColDeco](https://coldeco.ai/):** Visual AI-generated code inspection and review.
 - **[IntelliDev](https://intellidev.ai/):** ML-powered terminal workflow assistant for devs/logs/tasks.
+- **[Antigravity Reset Tracker](https://reset-antigravity.com):** Unofficial observatory of Google Antigravity quota resets, with a free live [SVG badge](https://reset-antigravity.com/api/badge.svg) and an [RSS feed](https://reset-antigravity.com/feed.xml).
 
 
 <a id="agent-workbenches"></a>

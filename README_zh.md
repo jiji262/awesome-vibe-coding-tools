@@ -149,6 +149,7 @@
 - **[BlackBox AI](https://blackbox.ai/):** 代码补全加安全扫描一体化。
 - **[ColDeco](https://coldeco.ai/):** 可视化 AI 生成的代码检查和审查。
 - **[IntelliDev](https://intellidev.ai/):** ML 驱动的终端工作流助手，用于开发/日志/任务。
+- **[Antigravity Reset Tracker](https://reset-antigravity.com/zh/):** 非官方的 Google Antigravity 配额重置观测站，提供免费的实时 [SVG 徽章](https://reset-antigravity.com/api/badge.svg) 和 [RSS 订阅](https://reset-antigravity.com/feed.xml)。
 
 
 <a id="agent-workbenches"></a>
