@@ -262,6 +262,7 @@ Agentic Development Environments (ADEs), local multi-CLI workspaces, task consol
 - **[gastownhall/beads](https://github.com/gastownhall/beads):** A Git-backed memory and issue graph upgrade for coding agents (moved from `steveyegge/beads`).
 - **[gastownhall/gastown](https://github.com/gastownhall/gastown):** Gas Town, a multi-agent workspace manager (moved from `steveyegge/gastown`).
 - **[snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks):** A simple task management system for managing AI dev agents.
+- **[QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem):** A memory service for coding agents that stores decisions on your computer with their original quotes and earlier versions.
 
 <a id="skills-context-packs"></a>
 ## 🧩 Skills, Context Engineering & Agent Packs

@@ -256,6 +256,7 @@
 - **[gastownhall/beads](https://github.com/gastownhall/beads)：** 基于 Git 的编码代理记忆与任务图谱增强工具（由 `steveyegge/beads` 迁移）。
 - **[gastownhall/gastown](https://github.com/gastownhall/gastown)：** Gas Town：多智能体工作区管理器（由 `steveyegge/gastown` 迁移）。
 - **[snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks)：** 一个用于管理 AI 开发智能体的简洁任务管理系统。
+- **[QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem)：** 面向编程智能体的记忆服务，在本机保存项目决策、所依据的原文与历史版本。
 
 <a id="skills-context-packs"></a>
 ## 🧩 Skills、上下文工程与 Agent 套件
