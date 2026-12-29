@@ -155,6 +155,7 @@
 - **[BlackBox AI](https://blackbox.ai/):** Code completion plus security scan all-in-one.
 - **[ColDeco](https://coldeco.ai/):** Visual AI-generated code inspection and review.
 - **[IntelliDev](https://intellidev.ai/):** ML-powered terminal workflow assistant for devs/logs/tasks.
+- **[DSH Explore](https://dshapp.ai/):** DeepSeek Harness plugin for trying interactive prototypes and turning selected examples into editable prompts with source credits.
 
 
 <a id="agent-workbenches"></a>
