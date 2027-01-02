@@ -77,6 +77,7 @@
 - **[Pi](https://pi.dev/):** Open-source terminal coding harness with multiple model providers, tree-structured sessions, and extensions, skills, and prompt templates. Supports interactive, print/JSON, RPC, and SDK use.
 - **[Kiro CLI](https://kiro.dev/docs/cli/):** Terminal agent for building, testing, and deploying applications, with interactive and headless modes, Kiro Reviewer (`/review`), `PreToolUse`/`PermissionRequest` hooks, ACP integration, and cross-device memory synced with Kiro IDE and Web.
 - **[Rovo Dev CLI](https://support.atlassian.com/rovo/docs/use-rovo-dev-cli/):** Atlassian's terminal coding agent with Jira/Confluence context, planning, session restoration, project memory, Git worktree mode, and MCP integrations.
+- **[superblood](https://github.com/yanstd888/superblood):** Pre-alpha open-source terminal coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction for self-hosted/VPS use.
 
 
 
