@@ -132,6 +132,7 @@
 ## 🔧 Specialized Tools
 
 - **[RepoPrompt](https://repoprompt.com/):** Mac-native AI file/code context builder, MCP server, and diff review workflow for structured codebase prompting.
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - Open-source (MIT) local-first MCP server for sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and notes across coding agents.
 - **[REA](https://github.com/morluto/rea):** Autonomous multi-agent reverse-engineering toolkit that analyzes undocumented codebases, runtime application behavior, and native binaries.
 - **[Craft Anything](https://github.com/storytold/craft-anything):** Rust-based framework for inspecting how existing software works and guiding coding agents to craft clean implementations.
 - **[DeepCode (Snyk)](https://snyk.io/product/deepcode-ai/):** AI fast code security analysis and actionable fix recommendations.
